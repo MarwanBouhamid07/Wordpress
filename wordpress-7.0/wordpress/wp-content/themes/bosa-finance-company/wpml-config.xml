@@ -1,0 +1,32 @@
+<wpml-config>
+    <admin-texts>
+        <key name="theme_mods_bosa-finance-company">
+            <key name="bosa_finance_company_header_phone_label" />
+            <key name="bosa_finance_company_contact_phone" />
+            <key name="bosa_finance_company_contact_email" />
+            <key name="bosa_finance_company_contact_address" />
+            <key name="bosa_finance_company_header_button_repeater" />
+            <key name="bosa_finance_company_transparent_header_button_repeater" />
+            <key name="bosa_finance_company_top_bar_name" />
+            <key name="bosa_finance_company_responsive_header_menu_text" />
+            <key name="bosa_finance_company_main_slider_button_repeater" />
+            <key name="bosa_finance_company_banner_title" />
+            <key name="bosa_finance_company_banner_subtitle" />
+            <key name="bosa_finance_company_main_banner_buttons_repeater" />
+            <key name="bosa_finance_company_highlight_posts_section_title" />
+            <key name="bosa_finance_company_highlight_posts_section_description" />
+            <key name="bosa_finance_company_latest_posts_section_title" />
+            <key name="bosa_finance_company_latest_posts_section_description" />
+            <key name="bosa_finance_company_feature_posts_section_title" />
+            <key name="bosa_finance_company_feature_posts_section_description" />
+            <key name="bosa_finance_company_blog_page_button_repeater" />
+            <key name="bosa_finance_company_single_post_author_title" />
+            <key name="bosa_finance_company_related_posts_title" />
+            <key name="bosa_finance_company_woocommerce_sale_badge_text" />
+            <key name="bosa_finance_company_woocommerce_sale_badge_percent" />
+            <key name="bosa_finance_company_blog_offer_one_label" />
+            <key name="bosa_finance_company_blog_offer_two_label" />
+            <key name="bosa_finance_company_blog_offer_three_label" />
+        </key>
+    </admin-texts>
+</wpml-config>

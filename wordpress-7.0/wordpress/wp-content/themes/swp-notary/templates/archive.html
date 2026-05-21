@@ -1,0 +1,35 @@
+<!-- wp:template-part {"slug":"header","theme":"swp-notary","tagName":"header"} /-->
+
+<!-- wp:pattern {"slug":"swp-notary/banner-archive","theme":"swp-notary","align":"wide"} /-->
+
+<!-- wp:cover {"overlayColor":"white","isUserOverlayColor":true,"isDark":false,"layout":{"type":"constrained"}} -->
+<div class="wp-block-cover is-light"><span aria-hidden="true" class="wp-block-cover__background has-white-background-color has-background-dim-100 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:group {"tagName":"main","className":"archive-page-main-group","style":{"spacing":{"margin":{"top":"0px"}}},"layout":{"type":"constrained"}} -->
+<main class="wp-block-group archive-page-main-group" style="margin-top:0px"><!-- wp:query-title {"type":"archive","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|30"}}}} /-->
+
+<!-- wp:query {"queryId":8,"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"exclude","inherit":true},"metadata":{"categories":["posts"],"patternName":"core/query-grid-posts","name":"Grid"},"layout":{"type":"default"}} -->
+<div class="wp-block-query"><!-- wp:post-template {"style":{"spacing":{"margin":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|80"}}},"fontSize":"h5","layout":{"type":"grid","columnCount":2}} -->
+<!-- wp:group {"style":{"border":{"color":"#f1f5f9","width":"1px","radius":{"topLeft":"12px","topRight":"12px","bottomLeft":"12px","bottomRight":"12px"}},"spacing":{"padding":{"right":"0px","left":"0px"},"margin":{"top":"0"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-border-color" style="border-color:#f1f5f9;border-width:1px;border-top-left-radius:12px;border-top-right-radius:12px;border-bottom-left-radius:12px;border-bottom-right-radius:12px;margin-top:0;padding-right:0px;padding-left:0px"><!-- wp:post-featured-image /-->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"25px","bottom":"35px","left":"25px","right":"25px"},"margin":{"top":"0px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="margin-top:0px;padding-top:25px;padding-right:25px;padding-bottom:35px;padding-left:25px"><!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group"><!-- wp:post-terms {"term":"category","style":{"typography":{"textDecoration":"none","fontStyle":"normal","fontWeight":"700"},"elements":{"link":{"color":{"text":"var:preset|color|blue"}}}},"textColor":"blue","fontSize":"font-12","fontFamily":"montserrat"} /-->
+
+<!-- wp:post-date {"metadata":{"bindings":{"datetime":{"source":"core/post-data","args":{"field":"date"}}}},"style":{"elements":{"link":{"color":{"text":"var:preset|color|blog-date-color"}}},"typography":{"fontStyle":"normal","fontWeight":"700"}},"textColor":"blog-date-color","fontSize":"font-12","fontFamily":"montserrat"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:post-title {"isLink":true,"style":{"elements":{"link":{"color":{"text":"var:preset|color|blog-title-color"}}},"spacing":{"margin":{"top":"20px"}}},"textColor":"blog-title-color","fontSize":"h5"} /-->
+
+<!-- wp:post-excerpt {"excerptLength":20,"style":{"elements":{"link":{"color":{"text":"var:preset|color|blog-desc-color"}}},"typography":{"lineHeight":"1.7"},"spacing":{"margin":{"top":"15px"}}},"textColor":"blog-desc-color","fontSize":"regular-14-blog"} /-->
+
+<!-- wp:group {"layout":{"type":"constrained","justifyContent":"left"}} -->
+<div class="wp-block-group"><!-- wp:read-more {"style":{"typography":{"fontSize":"14px","fontStyle":"normal","fontWeight":"700"},"elements":{"link":{"color":{"text":"var:preset|color|black"}}}},"textColor":"black","fontFamily":"montserrat"} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+<!-- /wp:post-template --></div>
+<!-- /wp:query --></main>
+<!-- /wp:group --></div></div>
+<!-- /wp:cover -->
+
+<!-- wp:template-part {"slug":"footer","theme":"swp-notary","tagName":"footer"} /-->

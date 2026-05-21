@@ -1,0 +1,3 @@
+.editor-styles-wrapper :where(.wp-site-blocks) > .wp-block-template-part {
+    margin-block-start: 0 !important;
+}
